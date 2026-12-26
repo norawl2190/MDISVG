@@ -6,6 +6,12 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+	<PropertyGroup>
+		<PackageLicenseExpression>MIT AND Apache-2.0</PackageLicenseExpression>
+	</PropertyGroup>
+	<ItemGroup>
+		<None Include="SvgFiles\LICENSE" Pack="true" PackagePath="SvgFiles/" />
+	</ItemGroup>
 	<ItemGroup>
 		<EmbeddedResource Include="SvgFiles\**\*.svg" />
 	</ItemGroup>

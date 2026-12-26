@@ -11,5 +11,7 @@
   <ItemGroup>
     <ProjectReference Include="..\MDISVG.Wpf\MDISVG.Wpf.csproj" />
   </ItemGroup>
-
+	<PropertyGroup>
+		<IsPackable>false</IsPackable>
+	</PropertyGroup>
 </Project>

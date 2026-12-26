@@ -2,20 +2,20 @@
 
 [Material Design Icons](https://pictogrammers.com/library/mdi/) for WPF and WinForms. It includes 7,447 icons, and you can use your own SVG files too.
 
-| Project | Use it for |
+| Package | Use it for |
 |---|---|
-| `MDISVG.Wpf` | WPF apps |
-| `MDISVG.WinForms` | WinForms apps |
-| `MDISVG` | The icons, shared by both. It is referenced automatically. |
+| [`MDISVG.Wpf`](https://www.nuget.org/packages/MDISVG.Wpf) | WPF apps |
+| [`MDISVG.WinForms`](https://www.nuget.org/packages/MDISVG.WinForms) | WinForms apps |
+| [`MDISVG`](https://www.nuget.org/packages/MDISVG) | The icons, shared by both. It is installed automatically. |
 
 Requires .NET 8 or later on Windows.
 
 ## WPF
 
-Reference the project:
+Install the package:
 
-```xml
-<ProjectReference Include="..\MDISVG.Wpf\MDISVG.Wpf.csproj" />
+```powershell
+dotnet add package MDISVG.Wpf
 ```
 
 Add the namespace to your window, then use an icon:
@@ -39,10 +39,10 @@ Without `Foreground`, the icon uses the text colour around it, for example in a 
 
 ## WinForms
 
-Reference the project:
+Install the package:
 
-```xml
-<ProjectReference Include="..\MDISVG.WinForms\MDISVG.WinForms.csproj" />
+```powershell
+dotnet add package MDISVG.WinForms
 ```
 
 Then add an icon in code:
@@ -147,8 +147,8 @@ Run `MDISVG.Wpf.Sample` or `MDISVG.WinForms.Sample`.
 
 ## License
 
-- **Code:** [MIT](LICENSE). This covers everything except the icons in `MDISVG/SvgFiles`.
-- **Icons:** [Material Design Icons](https://pictogrammers.com/library/mdi/) by [Pictogrammers](https://pictogrammers.com/), under the Pictogrammers Free License. Most are under the [Apache License 2.0](MDISVG/SvgFiles/LICENSE), and some may have their own license.
+- **Code:** [MIT](https://github.com/norawl2190/MDISVG/blob/master/LICENSE.txt). This covers everything except the icons in `MDISVG/SvgFiles`.
+- **Icons:** [Material Design Icons](https://pictogrammers.com/library/mdi/) by [Pictogrammers](https://pictogrammers.com/), under the Pictogrammers Free License. Most are under the [Apache License 2.0](https://github.com/norawl2190/MDISVG/blob/master/MDISVG/SvgFiles/LICENSE), and some may have their own license.
 - **Brand and logo icons** are [not covered by the icon license](https://pictogrammers.com/docs/general/license/). They belong to their owners, so check that you are allowed to use them.
 
 `MDISVG.WinForms` uses [SVG.NET](https://github.com/svg-net/SVG) (MS-PL), which depends on ExCSS (MIT).
