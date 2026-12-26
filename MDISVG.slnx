@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="MDISVG.WinForms.Sample/MDISVG.WinForms.Sample.csproj" />
+  <Project Path="MDISVG.WinForms/MDISVG.WinForms.csproj" />
+  <Project Path="MDISVG.Wpf.Sample/MDISVG.Wpf.Sample.csproj" />
+  <Project Path="MDISVG.Wpf/MDISVG.Wpf.csproj" />
+  <Project Path="MDISVG/MDISVG.csproj" />
+</Solution>
